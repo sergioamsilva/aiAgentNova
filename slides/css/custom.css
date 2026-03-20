@@ -1,0 +1,430 @@
+/* ==========================================================
+   AI Agents Workshop — Modern Dark Theme
+   ========================================================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    /* Brand palette */
+    --accent-cyan: #00d4ff;
+    --accent-blue: #6366f1;
+    --accent-purple: #a855f7;
+    --accent-green: #22c55e;
+    --accent-orange: #f59e0b;
+    --accent-red: #ef4444;
+    --accent-pink: #ec4899;
+
+    /* Surfaces */
+    --bg-dark: #0a0a0f;
+    --bg-card: rgba(255, 255, 255, 0.04);
+    --bg-card-hover: rgba(255, 255, 255, 0.07);
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-accent: rgba(99, 102, 241, 0.4);
+    --text-primary: #f0f0f5;
+    --text-secondary: #9ca3af;
+    --text-muted: #6b7280;
+
+    /* Gradients */
+    --gradient-brand: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue), var(--accent-purple));
+    --gradient-green: linear-gradient(135deg, #22c55e, #06b6d4);
+    --gradient-warm: linear-gradient(135deg, var(--accent-orange), var(--accent-pink));
+
+    /* Typography */
+    --r-heading-font: 'Inter', system-ui, -apple-system, sans-serif;
+    --r-main-font: 'Inter', system-ui, -apple-system, sans-serif;
+    --r-code-font: 'JetBrains Mono', 'Fira Code', monospace;
+    --r-main-font-size: 32px;
+}
+
+/* ---- Global overrides ---- */
+.reveal .slides {
+    text-align: left;
+}
+
+.reveal .slides section {
+    font-size: 0.82em;
+    line-height: 1.6;
+    color: var(--text-primary);
+}
+
+.reveal .slides section.center-slide {
+    text-align: center;
+}
+
+/* ---- Title Slide ---- */
+.reveal .slides section.title-slide {
+    text-align: center;
+    padding: 1em;
+}
+
+.reveal .slides section.title-slide h1 {
+    font-size: 2.6em;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    background: var(--gradient-brand);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.15em;
+    line-height: 1.15;
+}
+
+.reveal .slides section.title-slide .subtitle {
+    font-size: 1.25em;
+    font-weight: 300;
+    color: var(--text-secondary);
+    letter-spacing: 0.04em;
+    margin-bottom: 1.8em;
+}
+
+.reveal .slides section.title-slide .speaker {
+    font-size: 1.05em;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 0.2em;
+}
+
+.reveal .slides section.title-slide .speaker-email {
+    font-size: 0.85em;
+    color: var(--accent-cyan);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+.reveal .slides section.title-slide .tech-stack {
+    margin-top: 2em;
+    font-size: 0.75em;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.reveal .slides section.title-slide .title-decoration {
+    width: 120px;
+    height: 3px;
+    background: var(--gradient-brand);
+    margin: 0 auto 1.5em;
+    border-radius: 2px;
+}
+
+/* ---- Section Divider Slides ---- */
+.reveal .slides section.section-slide {
+    text-align: center;
+}
+
+.reveal .slides section.section-slide h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    background: var(--gradient-brand);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.3em;
+}
+
+.reveal .slides section.section-slide h3 {
+    color: var(--text-muted);
+    font-weight: 300;
+    font-size: 1.05em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.reveal .slides section.section-slide .section-line {
+    width: 80px;
+    height: 3px;
+    background: var(--gradient-brand);
+    margin: 1em auto;
+    border-radius: 2px;
+}
+
+/* ---- Headings ---- */
+.reveal h2 {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    margin-bottom: 0.5em;
+    letter-spacing: -0.02em;
+}
+
+.reveal h3 {
+    font-size: 1.05em;
+    font-weight: 500;
+    color: var(--accent-purple);
+}
+
+/* ---- Code Blocks ---- */
+.reveal pre {
+    width: 100%;
+    font-size: 0.55em;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.04);
+    backdrop-filter: blur(8px);
+}
+
+.reveal pre code {
+    font-family: var(--r-code-font);
+    line-height: 1.5;
+    padding: 1.2em !important;
+    max-height: 520px;
+    font-size: 0.95em;
+}
+
+.reveal code:not(pre code) {
+    font-family: var(--r-code-font);
+    background: rgba(99, 102, 241, 0.15);
+    padding: 0.15em 0.5em;
+    border-radius: 6px;
+    font-size: 0.88em;
+    color: var(--accent-cyan);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+/* ---- Tables ---- */
+.reveal table {
+    font-size: 0.75em;
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    margin: 0.5em 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border-subtle);
+}
+
+.reveal table th {
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--accent-cyan);
+    padding: 0.6em 0.9em;
+    font-weight: 600;
+    text-align: left;
+    border-bottom: 1px solid var(--border-accent);
+    font-size: 0.95em;
+    letter-spacing: 0.02em;
+}
+
+.reveal table td {
+    padding: 0.5em 0.9em;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.reveal table tr:last-child td {
+    border-bottom: none;
+}
+
+.reveal table tr:hover td {
+    background: var(--bg-card-hover);
+}
+
+/* ---- Lists ---- */
+.reveal ul, .reveal ol {
+    margin-left: 0.3em;
+}
+
+.reveal li {
+    margin-bottom: 0.35em;
+    line-height: 1.55;
+}
+
+.reveal li strong {
+    color: var(--accent-cyan);
+}
+
+/* ---- Columns Layout ---- */
+.columns {
+    display: flex;
+    gap: 1.2em;
+    align-items: flex-start;
+}
+
+.columns .col {
+    flex: 1;
+    min-width: 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 0.8em 1em;
+}
+
+.columns .col h3 {
+    text-align: center;
+    margin-bottom: 0.5em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+/* ---- Callout Boxes (glass style) ---- */
+.callout {
+    background: rgba(99, 102, 241, 0.08);
+    border-left: 3px solid var(--accent-blue);
+    padding: 0.7em 1.1em;
+    margin: 0.6em 0;
+    border-radius: 0 10px 10px 0;
+    font-size: 0.88em;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(99, 102, 241, 0.15);
+    border-left: 3px solid var(--accent-blue);
+}
+
+.callout.warning {
+    background: rgba(245, 158, 11, 0.08);
+    border-color: rgba(245, 158, 11, 0.15);
+    border-left-color: var(--accent-orange);
+}
+
+.callout.danger {
+    background: rgba(239, 68, 68, 0.08);
+    border-color: rgba(239, 68, 68, 0.15);
+    border-left-color: var(--accent-red);
+}
+
+.callout.success {
+    background: rgba(34, 197, 94, 0.08);
+    border-color: rgba(34, 197, 94, 0.15);
+    border-left-color: var(--accent-green);
+}
+
+/* ---- Mermaid Diagrams ---- */
+.mermaid {
+    font-size: 0.8em;
+    margin: 0.5em 0;
+}
+
+.mermaid svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---- Slide Number ---- */
+.reveal .slide-number {
+    font-family: var(--r-code-font);
+    font-size: 0.55em;
+    color: var(--text-muted);
+    background: transparent;
+    right: 16px;
+    bottom: 12px;
+}
+
+/* ---- Progress Bar ---- */
+.reveal .progress {
+    height: 3px;
+}
+
+.reveal .progress span {
+    background: var(--gradient-brand);
+}
+
+/* ---- Checklist ---- */
+.checklist {
+    list-style: none;
+    padding-left: 0;
+}
+
+.checklist li {
+    padding-left: 0.2em;
+}
+
+.checklist li::before {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 0.5em;
+    vertical-align: middle;
+    border-radius: 50%;
+    background: var(--gradient-green);
+    position: relative;
+    top: -1px;
+}
+
+.checklist li::after {
+    content: "";
+}
+
+/* ---- Break Slide ---- */
+.break-slide {
+    text-align: center;
+}
+
+.break-slide h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    background: var(--gradient-brand);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.3em;
+}
+
+/* ---- Dense slides ---- */
+.dense ul {
+    margin-top: 0.2em;
+}
+
+.dense li {
+    margin-bottom: 0.15em;
+    font-size: 0.9em;
+}
+
+/* ---- Good / Bad comparison ---- */
+.bad {
+    color: var(--accent-red);
+}
+
+.good {
+    color: var(--accent-green);
+}
+
+/* ---- Fragment animations ---- */
+.reveal .fragment {
+    transition: all 0.3s ease;
+}
+
+.reveal .fragment.visible {
+    opacity: 1;
+}
+
+/* ---- Custom selection color ---- */
+.reveal ::selection {
+    background: rgba(99, 102, 241, 0.4);
+    color: #fff;
+}
+
+/* ---- Pill / tag styling ---- */
+.pill {
+    display: inline-block;
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    color: var(--accent-cyan);
+    padding: 0.15em 0.6em;
+    border-radius: 999px;
+    font-size: 0.8em;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+.pill.green {
+    background: rgba(34, 197, 94, 0.15);
+    border-color: rgba(34, 197, 94, 0.3);
+    color: var(--accent-green);
+}
+
+.pill.orange {
+    background: rgba(245, 158, 11, 0.15);
+    border-color: rgba(245, 158, 11, 0.3);
+    color: var(--accent-orange);
+}
+
+/* ---- Glow effect for important items ---- */
+.glow {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3), 0 0 60px rgba(99, 102, 241, 0.1);
+}
+
+/* ---- Slide background subtle gradient ---- */
+.reveal .slide-background {
+    background: radial-gradient(ellipse at 20% 50%, rgba(99, 102, 241, 0.06) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.04) 0%, transparent 50%);
+}
